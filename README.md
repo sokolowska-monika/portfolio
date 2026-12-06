@@ -36,7 +36,7 @@ My goal is simple: to help build environments where quality, accessibility and a
 * Spanish (A1)
 * German (A1)
 
-## Certificates (major - more info available on request)
+## Certificates
 
 ### Testing
 | Certificate | Issued by | Issued on date | Credential ID |
@@ -46,7 +46,7 @@ My goal is simple: to help build environments where quality, accessibility and a
 | DHS Trusted Tester™ | U.S. Departament of Homeland Security | 06/2026 | TT-2606-09215 |
 | Web Accessibility Auditor | Certes/Ministry of Digital Affairs | 02/2026 | CERT/7/2026/00233 |
 | MITC Software Testing Level 01 | MITC | 09/2025 | 1757868673 |
-| ISTQB Certified Tester Foundation Level (CTFL)| SJSI | 07/2023 | 20794/CTFL/2023 |
+| ISTQB® Certified Tester Foundation Level (CTFL)| SJSI | 07/2023 | 20794/CTFL/2023 |
   
 ### Other
 
@@ -59,7 +59,7 @@ My goal is simple: to help build environments where quality, accessibility and a
 | AgileBA® Business Analyst Foundation | APMG International | 09/2026 | 091080509-V9GD |
 | Agile Change Agent | APMG International | 09/2026 | 091078737-JQXQ |
 | DTMethod® Foundation | APMG International | 08/2026 | 091075987-DSWR |
-| Professional Scrum Master Advanced Level - PSM II | Scrum.org | 06/2026 | 1326914 |
+| Professional Scrum Master Advanced Level - PSM II | scrum.org | 06/2026 | 1326914 |
 | Certified SAFe® 6 Scrum Master | SAFe® by Scaled Agile, Inc. | 12/2025 | 40878460-8326 |
 | EF SET English Certificate (C2 - Proficient) | EF SET | 11/2024 | - |
 | Certified SAFe® 6 Practitioner | SAFe® by Scaled Agile, Inc. | 07/2024 | 58794828-2676 |

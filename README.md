@@ -102,4 +102,6 @@ My goal is simple: to help build environments where quality, accessibility and a
 | Programming in C# | JSystems sp. z o.o. | 11/2024 |[Certificate](https://cv.sokolowska.qa/certificates/JSystems_C#_Monika_Sokolowska.pdf) |
 | SAFe® for Teams Course (6.0) | SAFe® by Scaled Agile, Inc. | 06/2024 | [Certificate](https://cv.sokolowska.qa/certificates/SAFe_6_For_Teams_Monika_Sokolowska.pdf) |
 
+## Badges
 Credly: [Credly - Monika Sokołowska](https://www.credly.com/users/monika-sokolowska.e972b065/badges/credly)
+Scrum.org: [Scrum.org - public profile](https://www.scrum.org/user/1381969)

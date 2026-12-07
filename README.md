@@ -12,7 +12,7 @@ I’m passionate about solving complex problems, improving processes, and foster
 My goal is simple: to help build environments where quality, accessibility and agility are not optional extras, but the natural way teams create meaningful digital experiences.
 
 ## Tools
-* **Test documentation / bug reporting:** `RTM`, `Zephyr` for Jira
+* **Test documentation / bug reporting:** `RTM`, `Zephyr for Jira`
 * **Documentation:** `Jira`, `Confluence`, `Trello`
 * **Creative:** `Miro`, `Figma`, `Canva`
 * **API testing:** `Postman`, `Insomnium`, `Bruno`, `Hoppscotch` (including automated test execution with Javascript)
@@ -22,7 +22,7 @@ My goal is simple: to help build environments where quality, accessibility and a
 * **Version control:** `GIT`- `Github`, `Gitlab`
 * **Graphics:** `Photoshop`, `Affinity`, `CorelDraw`
 * **Architectural:** `ArchiCAD`, `AutoCAD`
-* **Misc** `ShareX`, `Greenshot`, `OBS`, `Bandicam`, `Charles Proxy`
+* **Misc:** `ShareX`, `Greenshot`, `OBS`, `Bandicam`, `Charles Proxy`
 
 ## Languages
 * `Java` (basic)

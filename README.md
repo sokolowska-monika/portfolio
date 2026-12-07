@@ -75,7 +75,7 @@ My goal is simple: to help build environments where quality, accessibility and a
 | AI in Project Management | Inprogress® | 12/2026 | [Certificate]()|
 | Professional Agile Leadership™ – Evidence‑Based Management | Inprogress® | 12/2026 |[Certificate]()|
 | AI-Empowered Leading SAFe® | SAFe® by Scaled Agile, Inc. | 11/2026 |[Certificate]()|
-| ISTQB® Certified Tester Advanced Level - Test Management - CTAL-TM v.3.0 | Inprogress® | 12/2026 |[Certificate]()|
+| ISTQB® Certified Tester Advanced Level - Test Management - CTAL-TM v.3.0 | Inprogress® | 11/2026 |[Certificate]()|
 | Effective Time Management in Practice | Inprogress® | 11/2026 |[Certificate]()|
 | Negotiation – From Theory to Practice | Inprogress® | 11/2026 |[Certificate]()|
 | Professional Scrum Product Backlog Management Skills™ (PSPBMS) | Inprogress® | 11/2026 |[Certificate]()|

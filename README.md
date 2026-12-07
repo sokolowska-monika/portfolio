@@ -3,9 +3,9 @@
 ## About me
 Hello! My name is Monika Sokołowska. I am a former architect with scientific background, who decided to start a new career as a software tester in October 2022.  
 
-An Software QA Engineer, Scrum Master and accessibility advocate, I focus on crafting digital spaces that do not fail their users - because behind every interface stands a person trying to get something done.
+A Software QA Engineer, Scrum Master and accessibility advocate, I focus on crafting digital spaces that do not fail their users - because behind every interface stands a person trying to get something done.
 
-With solid over 3 years of hands‑on QA experience and a deep background as an architect, I bring a holistic, user-centered perspective to quality. I specialize in manual and automated testing, QA process design, and accessibility auditing, connecting engineering, UX, and business goals to deliver better products.
+With over 3 years of hands‑on QA experience and a deep background as an architect, I bring a holistic, user-centered perspective to quality. I specialize in manual and automated testing, QA process design, and accessibility auditing, connecting engineering, UX, and business goals to deliver better products. Alongside QA, I invest in facilitation and change-management skills to help teams adopt better ways of working.
 
 I’m passionate about solving complex problems, improving processes, and fostering collaboration, transparency, and psychological safety within teams. Continuous learning drives me, whether through new testing practices, accessibility standards, or ways to support agile delivery.
 
@@ -43,7 +43,7 @@ My goal is simple: to help build environments where quality, accessibility and a
 |:------------|:-----------|:-------------:|:----------------:|
 | ISTQB® Certified Tester Advanced Level - Test Analyst (CTAL-TA) | GASQ | 08/2026 |[Certificate](https://app.skillsclub.com/credential/308987-55185053cfdaab9636f0f56a63c413b99475a6767bb4442c9dd2c1b920872e70)|
 | MITC Accessibility Audit WCAG 2.1 Level A | MITC | 07/2026 | [Certificate](https://cv.sokolowska.qa/certificates/MITC_Accessibility_Audit_A_Monika_Sokolowska.pdf) |
-| DHS Trusted Tester™ | U.S. Departament of Homeland Security | 06/2026 | [Certificate](https://cv.sokolowska.qa/certificates/Trusted_Tester_Monika_Sokolowska.pdf) |
+| DHS Trusted Tester™ | U.S. Department of Homeland Security | 06/2026 | [Certificate](https://cv.sokolowska.qa/certificates/Trusted_Tester_Monika_Sokolowska.pdf) |
 | Web Accessibility Auditor | Certes/Ministry of Digital Affairs | 02/2026 | [Certificate](https://cv.sokolowska.qa/certificates/SDC_Monika_Sokolowska.pdf) |
 | MITC Software Testing Level 01 | MITC | 09/2025 | [Certificate](https://cv.sokolowska.qa/certificates/MITC_Software_Testing_Monika_Sokolowska.pdf) |
 | ISTQB® Certified Tester Foundation Level (CTFL)| SJSI | 07/2023 | [Certificate](https://cv.sokolowska.qa/certificates/ISTQB_FL_Monika_Sokolowska.pdf) |

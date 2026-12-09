@@ -51,6 +51,7 @@ My goal is simple: to help build environments where quality, accessibility and a
 ### Agile / Scrum
 | Certificate | Issued by | Issued on date | Certificate link|
 |:------------|:-----------|:-------------:|:----------------:|
+| Professional Agile Leadership - Evidence-Based Management | Scrum.org | 12/2026 | [Certificate]()| |
 | AI-Empowered SAFe® Agilist | SAFe® by Scaled Agile, Inc. | 12/2026 | [Certificate]()| |
 | Professional Scrum Product Backlog  Management Skills™ | Scrum.org | 11/2026 | [Certificate]()|
 | Professional Scrum Master Advanced Level - PSM II | Scrum.org | 06/2026 | [Certificate](https://cv.sokolowska.qa/certificates/PSM_II_Monika_Sokolowska.pdf) |
@@ -70,15 +71,15 @@ My goal is simple: to help build environments where quality, accessibility and a
 
 ## Courses
 
-| Course | Issued by | Issued on date | Link |
+| Course | Led by | Issued on date | Link |
 |:------------|:-----------|:-------------:|:----------------:|
 | AI in Project Management | Inprogress® | 12/2026 | [Certificate]()|
-| Professional Agile Leadership™ – Evidence‑Based Management | Inprogress® | 12/2026 |[Certificate]()|
-| AI-Empowered Leading SAFe® | SAFe® by Scaled Agile, Inc. | 11/2026 |[Certificate]()|
+| Professional Agile Leadership™ – Evidence‑Based Management | Inprogress® / Scrum.org  | 12/2026 |[Certificate]()|
+| AI-Empowered Leading SAFe® | Inprogress® / SAFe® by Scaled Agile, Inc. | 11/2026 |[Certificate]()|
 | ISTQB® Certified Tester Advanced Level - Test Management - CTAL-TM v.3.0 | Inprogress® | 11/2026 |[Certificate]()|
 | Effective Time Management in Practice | Inprogress® | 11/2026 |[Certificate]()|
 | Negotiation – From Theory to Practice | Inprogress® | 11/2026 |[Certificate]()|
-| Professional Scrum Product Backlog Management Skills™ (PSPBMS) | Inprogress® | 11/2026 |[Certificate]()|
+| Professional Scrum Product Backlog Management Skills™ (PSPBMS) | Inprogress® / Scrum.org | 11/2026 |[Certificate]()|
 | Virtual Team Management | Inprogress® | 11/2026 |[Certificate](https://cv.sokolowska.qa/certificates/Inprogress_Virtual_Team_Management_Monika_Soko%C5%82owska.pdf) |
 | Change Management Foundation | Inprogress® | 10/2026 |[Certificate](https://cv.sokolowska.qa/certificates/Inprogress_Change_Management_Foundation_Monika_Soko%C5%82owska.pdf) |
 | Facilitation Foundation - Fast Track | Inprogress® | 09/2026 |[Certificate](https://cv.sokolowska.qa/certificates/Inprogress_Facilitation_Foundation_Fast_Track_Monika_Soko%C5%82owska.pdf)|
